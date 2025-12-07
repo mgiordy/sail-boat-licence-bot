@@ -1,0 +1,27 @@
+{
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "chat_id": 0,
+  "timezone": "Europe/Rome",
+  "reminders": [
+    {
+      "id": "assignment",
+      "name": "Daily Assignment",
+      "question": "Did you complete your assignment today?",
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+      "time": "18:00",
+      "follow_up_hours": 2,
+      "complaint_message": "⚠️ ATTENTION! You didn't complete your assignment!",
+      "enabled": true
+    },
+    {
+      "id": "carteggio",
+      "name": "Weekend Carteggio",
+      "question": "Did you do your carteggio today?",
+      "days": ["sat", "sun"],
+      "time": "18:00",
+      "follow_up_hours": 2,
+      "complaint_message": "⚠️ Hey! Where's your carteggio?!",
+      "enabled": true
+    }
+  ]
+}
